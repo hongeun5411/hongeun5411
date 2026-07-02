@@ -1,5 +1,5 @@
 <!-- Header -->
-!rect(https://capsule-render.vercel.app/api?type=rect&color=gradient&text=hongeun5411&fontAlign=30&fontSize=30&textBg=true&desc=Problem%20Solving%20Developer&descAlign=60&descAlignY=50)
+![rect](https://capsule-render.vercel.app/api?type=rect&color=gradient&text=hongeun&fontAlign=30&fontSize=30&textBg=true&desc=Problem%20Solving%20Developer&descAlign=60&descAlignY=50)
 
 ---
 
@@ -38,10 +38,10 @@
 ---
 
 ## 🌍 나와 연결하기
-![Gmail](mailto:메일주소) 
-![Notion](노션포트폴리오주소)
+[![Gmail](https://img.shields.io/badge/이메일-보내기-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:메일주소)
+[![Notion](https://img.shields.io/badge/포트폴리오-Notion-000000?style=flat-square&logo=Notion&logoColor=white)](노션포트폴리오주소)
 
 ---
 
 <!-- Footer -->
-!footer
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer)

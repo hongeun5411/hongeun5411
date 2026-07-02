@@ -1,5 +1,5 @@
 <!-- Header -->
-!rect
+!rect(https://capsule-render.vercel.app/api?type=rect&color=gradient&text=hongeun5411&fontAlign=30&fontSize=30&textBg=true&desc=Problem%20Solving%20Developer&descAlign=60&descAlignY=50)
 
 ---
 
@@ -38,7 +38,7 @@
 ---
 
 ## 🌍 나와 연결하기
-![Gmail](mailto:메일주소)
+![Gmail](mailto:메일주소) 
 ![Notion](노션포트폴리오주소)
 
 ---
